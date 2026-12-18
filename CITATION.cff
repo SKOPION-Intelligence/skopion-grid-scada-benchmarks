@@ -1,0 +1,56 @@
+cff-version: 1.2.0
+title: "SKOPION Power-SCADA Resilience (skopion-grid-scada) v0.5.1 — Verified Benchmark & Audit Evidence Pack"
+message: "If you use this benchmark dataset or verification evidence pack in academic, institutional, or R&D work, please cite it as below."
+type: dataset
+version: "0.5.1"
+date-released: "2026-12-18"
+license: CC-BY-4.0
+url: "https://skopion.de/en/research-innovation/power-scada-resilience"
+repository-artifact: "https://github.com/SKOPION-Intelligence/skopion-grid-scada-benchmarks"
+doi: "10.5281/zenodo.25384642"
+authors:
+  - family-names: "Joachimiak"
+    given-names: "Bartosz"
+    orcid: "https://orcid.org/0009-0002-1713-9490"
+    affiliation: "SKOPION Intelligence"
+keywords:
+  - power-grid-resilience
+  - scada-security
+  - formal-verification
+  - z3-smt
+  - remedial-action-scheme
+  - quasi-steady-state-ac
+  - cascading-outages
+references:
+  - type: article
+    authors:
+      - family-names: "Josz"
+        given-names: "Cedric"
+      - family-names: "Fliscounakis"
+        given-names: "Stephane"
+      - family-names: "Maeght"
+        given-names: "Jean"
+      - family-names: "Panciatici"
+        given-names: "Patrick"
+    title: "AC Power Flow Data in MATPOWER and QCQP Format: iTesla, RTE Snapshots, and PEGASE"
+    year: 2016
+    journal: "arXiv preprint arXiv:1603.01533"
+    notes: "Underlying synthetic European 1,354-bus network (case1354pegase) distributed under CC BY 4.0."
+  - type: article
+    authors:
+      - family-names: "Fliscounakis"
+        given-names: "Stephane"
+      - family-names: "Panciatici"
+        given-names: "Patrick"
+      - family-names: "Capitanescu"
+        given-names: "Florin"
+      - family-names: "Wehenkel"
+        given-names: "Louis"
+    title: "Contingency ranking with respect to overloads in very large power systems taking into account uncertainty, preventive and corrective actions"
+    journal: "IEEE Transactions on Power Systems"
+    volume: 28
+    issue: 4
+    start: 4909
+    end: 4917
+    year: 2013
+    doi: "10.1109/TPWRS.2013.2251015"

@@ -1,0 +1,202 @@
+[
+  {
+    "scenario_id": "case118_n2_r_zone_2_000",
+    "case_name": "case118",
+    "initial_target_mw": 4878.3
+  },
+  {
+    "scenario_id": "case118_n3_r_zone_0_001",
+    "case_name": "case118",
+    "initial_target_mw": 4551.666
+  },
+  {
+    "scenario_id": "case118_n2_r_zone_1_002",
+    "case_name": "case118",
+    "initial_target_mw": 5128.578
+  },
+  {
+    "scenario_id": "case118_n2_r_zone_1_003",
+    "case_name": "case118",
+    "initial_target_mw": 4441.374
+  },
+  {
+    "scenario_id": "case118_n2_r_zone_1_004",
+    "case_name": "case118",
+    "initial_target_mw": 5132.82
+  },
+  {
+    "scenario_id": "case118_n3_r_zone_0_005",
+    "case_name": "case118",
+    "initial_target_mw": 4941.93
+  },
+  {
+    "scenario_id": "case118_n2_r_zone_1_006",
+    "case_name": "case118",
+    "initial_target_mw": 4958.898
+  },
+  {
+    "scenario_id": "case118_n3_r_zone_0_007",
+    "case_name": "case118",
+    "initial_target_mw": 5170.998
+  },
+  {
+    "scenario_id": "case118_n2_r_zone_2_008",
+    "case_name": "case118",
+    "initial_target_mw": 4929.204
+  },
+  {
+    "scenario_id": "case118_n2_r_zone_1_009",
+    "case_name": "case118",
+    "initial_target_mw": 4691.652
+  },
+  {
+    "scenario_id": "case118_n2_r_zone_2_010",
+    "case_name": "case118",
+    "initial_target_mw": 4538.94
+  },
+  {
+    "scenario_id": "case118_n3_r_zone_0_011",
+    "case_name": "case118",
+    "initial_target_mw": 4466.826
+  },
+  {
+    "scenario_id": "case118_n2_r_zone_1_012",
+    "case_name": "case118",
+    "initial_target_mw": 4632.264
+  },
+  {
+    "scenario_id": "case118_n2_r_zone_1_013",
+    "case_name": "case118",
+    "initial_target_mw": 5009.802
+  },
+  {
+    "scenario_id": "case118_n3_r_zone_0_014",
+    "case_name": "case118",
+    "initial_target_mw": 5052.222
+  },
+  {
+    "scenario_id": "case118_n3_r_zone_0_015",
+    "case_name": "case118",
+    "initial_target_mw": 4598.328
+  },
+  {
+    "scenario_id": "case118_n2_r_zone_2_016",
+    "case_name": "case118",
+    "initial_target_mw": 4971.624
+  },
+  {
+    "scenario_id": "case118_n2_r_zone_1_017",
+    "case_name": "case118",
+    "initial_target_mw": 4980.108
+  },
+  {
+    "scenario_id": "case118_n3_r_zone_0_018",
+    "case_name": "case118",
+    "initial_target_mw": 4886.784
+  },
+  {
+    "scenario_id": "case118_n2_r_zone_2_019",
+    "case_name": "case118",
+    "initial_target_mw": 5047.98
+  },
+  {
+    "scenario_id": "case300_n1_r_zone_2_000",
+    "case_name": "case300",
+    "initial_target_mw": 24491.537
+  },
+  {
+    "scenario_id": "case300_n2_r_zone_2_001",
+    "case_name": "case300",
+    "initial_target_mw": 26637.825
+  },
+  {
+    "scenario_id": "case300_n1_r_zone_2_002",
+    "case_name": "case300",
+    "initial_target_mw": 26685.52
+  },
+  {
+    "scenario_id": "case300_n1_r_zone_2_003",
+    "case_name": "case300",
+    "initial_target_mw": 24038.431
+  },
+  {
+    "scenario_id": "case300_n1_r_zone_2_004",
+    "case_name": "case300",
+    "initial_target_mw": 24491.537
+  },
+  {
+    "scenario_id": "case300_n1_r_zone_2_005",
+    "case_name": "case300",
+    "initial_target_mw": 24372.298
+  },
+  {
+    "scenario_id": "case300_n1_r_zone_0_006",
+    "case_name": "case300",
+    "initial_target_mw": 24825.404
+  },
+  {
+    "scenario_id": "case300_n1_r_zone_2_007",
+    "case_name": "case300",
+    "initial_target_mw": 25302.357
+  },
+  {
+    "scenario_id": "case300_n2_r_zone_2_008",
+    "case_name": "case300",
+    "initial_target_mw": 24086.126
+  },
+  {
+    "scenario_id": "case300_n1_r_zone_2_009",
+    "case_name": "case300",
+    "initial_target_mw": 25850.853
+  },
+  {
+    "scenario_id": "case300_n1_r_zone_2_010",
+    "case_name": "case300",
+    "initial_target_mw": 24730.013
+  },
+  {
+    "scenario_id": "case300_n1_r_zone_2_011",
+    "case_name": "case300",
+    "initial_target_mw": 24849.251
+  },
+  {
+    "scenario_id": "case300_n1_r_zone_2_012",
+    "case_name": "case300",
+    "initial_target_mw": 24849.251
+  },
+  {
+    "scenario_id": "case300_n1_r_zone_2_013",
+    "case_name": "case300",
+    "initial_target_mw": 24777.708
+  },
+  {
+    "scenario_id": "case300_n1_r_zone_2_014",
+    "case_name": "case300",
+    "initial_target_mw": 25087.728
+  },
+  {
+    "scenario_id": "case300_n1_r_zone_2_015",
+    "case_name": "case300",
+    "initial_target_mw": 24181.517
+  },
+  {
+    "scenario_id": "case300_n1_r_zone_2_016",
+    "case_name": "case300",
+    "initial_target_mw": 25707.767
+  },
+  {
+    "scenario_id": "case300_n1_r_zone_2_017",
+    "case_name": "case300",
+    "initial_target_mw": 25230.814
+  },
+  {
+    "scenario_id": "case300_n1_r_zone_2_018",
+    "case_name": "case300",
+    "initial_target_mw": 24753.861
+  },
+  {
+    "scenario_id": "case300_n1_r_zone_0_019",
+    "case_name": "case300",
+    "initial_target_mw": 24109.974
+  }
+]

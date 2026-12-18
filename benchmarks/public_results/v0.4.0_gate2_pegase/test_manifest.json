@@ -1,0 +1,102 @@
+[
+  {
+    "scenario_id": "case1354pegase_n1_r_zone_2_000",
+    "case_name": "case1354pegase",
+    "initial_target_mw": 78520.625
+  },
+  {
+    "scenario_id": "case1354pegase_n1_r_zone_2_001",
+    "case_name": "case1354pegase",
+    "initial_target_mw": 77705.018
+  },
+  {
+    "scenario_id": "case1354pegase_n1_r_zone_4_002",
+    "case_name": "case1354pegase",
+    "initial_target_mw": 77408.434
+  },
+  {
+    "scenario_id": "case1354pegase_n1_r_zone_4_003",
+    "case_name": "case1354pegase",
+    "initial_target_mw": 74739.178
+  },
+  {
+    "scenario_id": "case1354pegase_n1_r_zone_1_004",
+    "case_name": "case1354pegase",
+    "initial_target_mw": 74368.448
+  },
+  {
+    "scenario_id": "case1354pegase_n1_r_zone_4_005",
+    "case_name": "case1354pegase",
+    "initial_target_mw": 79039.647
+  },
+  {
+    "scenario_id": "case1354pegase_n1_r_zone_5_006",
+    "case_name": "case1354pegase",
+    "initial_target_mw": 79410.377
+  },
+  {
+    "scenario_id": "case1354pegase_n1_r_zone_1_007",
+    "case_name": "case1354pegase",
+    "initial_target_mw": 74442.594
+  },
+  {
+    "scenario_id": "case1354pegase_n2_r_zone_3_008",
+    "case_name": "case1354pegase",
+    "initial_target_mw": 79187.939
+  },
+  {
+    "scenario_id": "case1354pegase_n1_r_zone_5_009",
+    "case_name": "case1354pegase",
+    "initial_target_mw": 77927.457
+  },
+  {
+    "scenario_id": "case1354pegase_n1_r_zone_4_010",
+    "case_name": "case1354pegase",
+    "initial_target_mw": 77334.288
+  },
+  {
+    "scenario_id": "case1354pegase_n1_r_zone_5_011",
+    "case_name": "case1354pegase",
+    "initial_target_mw": 75109.908
+  },
+  {
+    "scenario_id": "case1354pegase_n1_r_zone_1_012",
+    "case_name": "case1354pegase",
+    "initial_target_mw": 78224.041
+  },
+  {
+    "scenario_id": "case1354pegase_n1_r_zone_2_013",
+    "case_name": "case1354pegase",
+    "initial_target_mw": 78224.041
+  },
+  {
+    "scenario_id": "case1354pegase_n2_r_zone_0_014",
+    "case_name": "case1354pegase",
+    "initial_target_mw": 74516.74
+  },
+  {
+    "scenario_id": "case1354pegase_n1_r_zone_4_015",
+    "case_name": "case1354pegase",
+    "initial_target_mw": 76889.412
+  },
+  {
+    "scenario_id": "case1354pegase_n1_r_zone_1_016",
+    "case_name": "case1354pegase",
+    "initial_target_mw": 77630.872
+  },
+  {
+    "scenario_id": "case1354pegase_n1_r_zone_2_017",
+    "case_name": "case1354pegase",
+    "initial_target_mw": 77630.872
+  },
+  {
+    "scenario_id": "case1354pegase_n1_r_zone_4_018",
+    "case_name": "case1354pegase",
+    "initial_target_mw": 77037.704
+  },
+  {
+    "scenario_id": "case1354pegase_n1_r_zone_5_019",
+    "case_name": "case1354pegase",
+    "initial_target_mw": 74442.594
+  }
+]

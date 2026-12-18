@@ -1,0 +1,27 @@
+SKOPION Power-SCADA Resilience — Public Evidence Archive Licensing
+Copyright 2026 SKOPION Intelligence (Mönchengladbach, Germany; EU PIC 861665939)
+
+This public repository / Zenodo dataset deposit separates permissions cleanly across
+artifact categories:
+
+1. Benchmark Evidence, Hashes, Reports, and Documentation (`CC BY 4.0`)
+   - Files: `README.md`, `DATA_LICENSES.md`, `CITATION.cff`, `SECURITY.md`,
+     `docs/HORIZON_SSRI_01_PARTNER_BRIEF.md`, `benchmarks/**`,
+     and `RELEASE_MANIFEST_SHA256.txt`.
+   - License: Creative Commons Attribution 4.0 International (`CC BY 4.0`).
+   - Full legal text: https://creativecommons.org/licenses/by/4.0/legalcode
+   - Underlying test network `case1354pegase` carries independent `CC BY 4.0`
+     attribution (Josz et al., 2016; Fliscounakis et al., 2013; EU FP7 PEGASE).
+
+2. Standalone Audit Verification Script (`Apache-2.0`)
+   - File: `scripts/verify_evidence_pack.py`
+   - License: Apache License, Version 2.0 (`SPDX-License-Identifier: Apache-2.0`).
+   - Full text: https://www.apache.org/licenses/LICENSE-2.0.txt
+
+3. Proprietary Core Software & Model Weights (All Rights Reserved — NOT Included)
+   - The unreleased `skopion-grid-scada` simulation/verification/optimization
+     source code, offline demonstrator container, and trained Gate 1 `.pt`
+     model checkpoints remain exclusive proprietary Background IP of
+     SKOPION Intelligence (Mönchengladbach, Germany).
+   - Zero license grant is implied or conveyed for unreleased source code or weights.
+   - Institutional / TSO / DSO evaluation access is provided strictly under NDA.

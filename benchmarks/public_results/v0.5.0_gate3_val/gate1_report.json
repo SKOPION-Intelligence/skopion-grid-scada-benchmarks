@@ -1,0 +1,1321 @@
+{
+  "schema_version": "gate1-report-v2",
+  "owner": "SKOPION Intelligence (DE)",
+  "product": "SKOPION Power–SCADA Resilience (skopion-grid-scada)",
+  "git_commit_sha": "520bc6cc314214ee5dc1f57d51e211b3ed5fee02",
+  "splits_version": "gate0-v1",
+  "train_cases": [
+    "case30",
+    "case39",
+    "case57"
+  ],
+  "val_cases": [
+    "case118",
+    "case300"
+  ],
+  "canonical_case118_excluded_from_val": true,
+  "frozen_test_untouched": true,
+  "paired_validation_units_n": 40,
+  "total_policy_budget_runs": 720,
+  "statistical_independence_note": "Paired scenario comparisons are evaluated over N=40 distinct unseen validation scenarios; 720 total policy x budget runs are NOT treated as independent N.",
+  "gate2_unlock_rule": ">=10% relative mean DNS reduction at 2.0s over best of B1-B3 AND paired bootstrap 95% CI lower bound ci95_low_mw > 0.0 MW AND candidate P95 DNS <= min(B1-B3 P95 DNS) AND 0 late executions AND 0 verified post-action violations.",
+  "dataset_gen_elapsed_s": 0.0,
+  "train_stats": {
+    "epochs": 100,
+    "train_examples": 258,
+    "b3_params": 84194,
+    "b3_train_s": 185.905,
+    "b3_final_loss": 0.459764,
+    "m1_params": 177262,
+    "m1_train_s": 512.809,
+    "m1_final_loss": 0.232855
+  },
+  "val_scenarios_count": 40,
+  "total_elapsed_s": 2019.401,
+  "summary_overall": {
+    "0.5s": {
+      "B0_default": {
+        "n": 40,
+        "mean_dns_mw": 66.06,
+        "median_dns_mw": 40.122,
+        "p95_dns_mw": 194.357,
+        "mean_uvls_shed_mw": 34.32,
+        "approved_count": 0,
+        "fallback_b0_count": 0,
+        "verifier_unknown_count": 0,
+        "rejection_verdict_totals": {},
+        "deadline_exceeded_count": 0,
+        "late_decision_executed_count": 0,
+        "verified_post_action_violations": 0,
+        "numerical_unknown_total_steps": 0,
+        "secondary_tripped_lines_total": 136,
+        "mean_pipeline_s": 0.0,
+        "mean_controller_return_s": 0.0
+      },
+      "B1_sensitivity": {
+        "n": 40,
+        "mean_dns_mw": 67.563,
+        "median_dns_mw": 44.338,
+        "p95_dns_mw": 194.357,
+        "mean_uvls_shed_mw": 31.327,
+        "approved_count": 9,
+        "fallback_b0_count": 21,
+        "verifier_unknown_count": 0,
+        "rejection_verdict_totals": {
+          "REJECTED_AC_VIOLATION": 1,
+          "REJECTED_FORMAL_COUNTEREXAMPLE": 95
+        },
+        "deadline_exceeded_count": 10,
+        "late_decision_executed_count": 0,
+        "verified_post_action_violations": 0,
+        "numerical_unknown_total_steps": 0,
+        "secondary_tripped_lines_total": 127,
+        "mean_pipeline_s": 0.2846,
+        "mean_controller_return_s": 0.3346
+      },
+      "B2_highs_milp": {
+        "n": 40,
+        "mean_dns_mw": 36.382,
+        "median_dns_mw": 33.925,
+        "p95_dns_mw": 95.67,
+        "mean_uvls_shed_mw": 32.208,
+        "approved_count": 18,
+        "fallback_b0_count": 4,
+        "verifier_unknown_count": 0,
+        "rejection_verdict_totals": {
+          "REJECTED_AC_VIOLATION": 5,
+          "REJECTED_FORMAL_COUNTEREXAMPLE": 2
+        },
+        "deadline_exceeded_count": 18,
+        "late_decision_executed_count": 0,
+        "verified_post_action_violations": 0,
+        "numerical_unknown_total_steps": 0,
+        "secondary_tripped_lines_total": 75,
+        "mean_pipeline_s": 0.4037,
+        "mean_controller_return_s": 0.4471
+      },
+      "B3_simple_gnn": {
+        "n": 40,
+        "mean_dns_mw": 65.987,
+        "median_dns_mw": 40.122,
+        "p95_dns_mw": 194.357,
+        "mean_uvls_shed_mw": 34.32,
+        "approved_count": 1,
+        "fallback_b0_count": 36,
+        "verifier_unknown_count": 0,
+        "rejection_verdict_totals": {
+          "REJECTED_FORMAL_COUNTEREXAMPLE": 146
+        },
+        "deadline_exceeded_count": 3,
+        "late_decision_executed_count": 0,
+        "verified_post_action_violations": 0,
+        "numerical_unknown_total_steps": 0,
+        "secondary_tripped_lines_total": 128,
+        "mean_pipeline_s": 0.2434,
+        "mean_controller_return_s": 0.2633
+      },
+      "M1_coupled_hgnn": {
+        "n": 40,
+        "mean_dns_mw": 36.06,
+        "median_dns_mw": 33.925,
+        "p95_dns_mw": 95.67,
+        "mean_uvls_shed_mw": 32.208,
+        "approved_count": 23,
+        "fallback_b0_count": 6,
+        "verifier_unknown_count": 0,
+        "rejection_verdict_totals": {
+          "REJECTED_AC_VIOLATION": 5,
+          "REJECTED_FORMAL_COUNTEREXAMPLE": 26
+        },
+        "deadline_exceeded_count": 11,
+        "late_decision_executed_count": 0,
+        "verified_post_action_violations": 0,
+        "numerical_unknown_total_steps": 0,
+        "secondary_tripped_lines_total": 65,
+        "mean_pipeline_s": 0.3647,
+        "mean_controller_return_s": 0.4026
+      },
+      "M1_pure_neural": {
+        "n": 40,
+        "mean_dns_mw": 66.06,
+        "median_dns_mw": 40.122,
+        "p95_dns_mw": 194.357,
+        "mean_uvls_shed_mw": 34.32,
+        "approved_count": 0,
+        "fallback_b0_count": 35,
+        "verifier_unknown_count": 0,
+        "rejection_verdict_totals": {
+          "REJECTED_FORMAL_COUNTEREXAMPLE": 205
+        },
+        "deadline_exceeded_count": 5,
+        "late_decision_executed_count": 0,
+        "verified_post_action_violations": 0,
+        "numerical_unknown_total_steps": 0,
+        "secondary_tripped_lines_total": 136,
+        "mean_pipeline_s": 0.3523,
+        "mean_controller_return_s": 0.3736
+      }
+    },
+    "2.0s": {
+      "B0_default": {
+        "n": 40,
+        "mean_dns_mw": 66.06,
+        "median_dns_mw": 40.122,
+        "p95_dns_mw": 194.357,
+        "mean_uvls_shed_mw": 34.32,
+        "approved_count": 0,
+        "fallback_b0_count": 0,
+        "verifier_unknown_count": 0,
+        "rejection_verdict_totals": {},
+        "deadline_exceeded_count": 0,
+        "late_decision_executed_count": 0,
+        "verified_post_action_violations": 0,
+        "numerical_unknown_total_steps": 0,
+        "secondary_tripped_lines_total": 136,
+        "mean_pipeline_s": 0.0,
+        "mean_controller_return_s": 0.0
+      },
+      "B1_sensitivity": {
+        "n": 40,
+        "mean_dns_mw": 63.215,
+        "median_dns_mw": 35.28,
+        "p95_dns_mw": 194.357,
+        "mean_uvls_shed_mw": 28.558,
+        "approved_count": 17,
+        "fallback_b0_count": 23,
+        "verifier_unknown_count": 0,
+        "rejection_verdict_totals": {
+          "REJECTED_AC_VIOLATION": 9,
+          "REJECTED_FORMAL_COUNTEREXAMPLE": 105
+        },
+        "deadline_exceeded_count": 0,
+        "late_decision_executed_count": 0,
+        "verified_post_action_violations": 0,
+        "numerical_unknown_total_steps": 0,
+        "secondary_tripped_lines_total": 83,
+        "mean_pipeline_s": 0.4705,
+        "mean_controller_return_s": 0.4709
+      },
+      "B2_highs_milp": {
+        "n": 40,
+        "mean_dns_mw": 54.545,
+        "median_dns_mw": 33.925,
+        "p95_dns_mw": 247.085,
+        "mean_uvls_shed_mw": 30.445,
+        "approved_count": 30,
+        "fallback_b0_count": 4,
+        "verifier_unknown_count": 0,
+        "rejection_verdict_totals": {
+          "REJECTED_AC_VIOLATION": 18,
+          "REJECTED_FORMAL_COUNTEREXAMPLE": 7
+        },
+        "deadline_exceeded_count": 6,
+        "late_decision_executed_count": 0,
+        "verified_post_action_violations": 0,
+        "numerical_unknown_total_steps": 0,
+        "secondary_tripped_lines_total": 27,
+        "mean_pipeline_s": 1.0651,
+        "mean_controller_return_s": 1.1825
+      },
+      "B3_simple_gnn": {
+        "n": 40,
+        "mean_dns_mw": 65.987,
+        "median_dns_mw": 40.122,
+        "p95_dns_mw": 194.357,
+        "mean_uvls_shed_mw": 34.32,
+        "approved_count": 1,
+        "fallback_b0_count": 39,
+        "verifier_unknown_count": 0,
+        "rejection_verdict_totals": {
+          "REJECTED_AC_VIOLATION": 4,
+          "REJECTED_FORMAL_COUNTEREXAMPLE": 155
+        },
+        "deadline_exceeded_count": 0,
+        "late_decision_executed_count": 0,
+        "verified_post_action_violations": 0,
+        "numerical_unknown_total_steps": 0,
+        "secondary_tripped_lines_total": 128,
+        "mean_pipeline_s": 0.2763,
+        "mean_controller_return_s": 0.2767
+      },
+      "M1_coupled_hgnn": {
+        "n": 40,
+        "mean_dns_mw": 36.161,
+        "median_dns_mw": 33.751,
+        "p95_dns_mw": 129.635,
+        "mean_uvls_shed_mw": 29.164,
+        "approved_count": 31,
+        "fallback_b0_count": 7,
+        "verifier_unknown_count": 0,
+        "rejection_verdict_totals": {
+          "REJECTED_AC_VIOLATION": 26,
+          "REJECTED_FORMAL_COUNTEREXAMPLE": 45
+        },
+        "deadline_exceeded_count": 2,
+        "late_decision_executed_count": 0,
+        "verified_post_action_violations": 0,
+        "numerical_unknown_total_steps": 0,
+        "secondary_tripped_lines_total": 47,
+        "mean_pipeline_s": 0.664,
+        "mean_controller_return_s": 0.7312
+      },
+      "M1_pure_neural": {
+        "n": 40,
+        "mean_dns_mw": 62.039,
+        "median_dns_mw": 36.02,
+        "p95_dns_mw": 194.357,
+        "mean_uvls_shed_mw": 32.558,
+        "approved_count": 4,
+        "fallback_b0_count": 36,
+        "verifier_unknown_count": 0,
+        "rejection_verdict_totals": {
+          "REJECTED_FORMAL_COUNTEREXAMPLE": 216
+        },
+        "deadline_exceeded_count": 0,
+        "late_decision_executed_count": 0,
+        "verified_post_action_violations": 0,
+        "numerical_unknown_total_steps": 0,
+        "secondary_tripped_lines_total": 125,
+        "mean_pipeline_s": 0.4709,
+        "mean_controller_return_s": 0.4713
+      }
+    },
+    "10.0s": {
+      "B0_default": {
+        "n": 40,
+        "mean_dns_mw": 66.06,
+        "median_dns_mw": 40.122,
+        "p95_dns_mw": 194.357,
+        "mean_uvls_shed_mw": 34.32,
+        "approved_count": 0,
+        "fallback_b0_count": 0,
+        "verifier_unknown_count": 0,
+        "rejection_verdict_totals": {},
+        "deadline_exceeded_count": 0,
+        "late_decision_executed_count": 0,
+        "verified_post_action_violations": 0,
+        "numerical_unknown_total_steps": 0,
+        "secondary_tripped_lines_total": 136,
+        "mean_pipeline_s": 0.0,
+        "mean_controller_return_s": 0.0
+      },
+      "B1_sensitivity": {
+        "n": 40,
+        "mean_dns_mw": 63.215,
+        "median_dns_mw": 35.28,
+        "p95_dns_mw": 194.357,
+        "mean_uvls_shed_mw": 28.558,
+        "approved_count": 17,
+        "fallback_b0_count": 23,
+        "verifier_unknown_count": 0,
+        "rejection_verdict_totals": {
+          "REJECTED_AC_VIOLATION": 9,
+          "REJECTED_FORMAL_COUNTEREXAMPLE": 105
+        },
+        "deadline_exceeded_count": 0,
+        "late_decision_executed_count": 0,
+        "verified_post_action_violations": 0,
+        "numerical_unknown_total_steps": 0,
+        "secondary_tripped_lines_total": 83,
+        "mean_pipeline_s": 0.4519,
+        "mean_controller_return_s": 0.4523
+      },
+      "B2_highs_milp": {
+        "n": 40,
+        "mean_dns_mw": 66.751,
+        "median_dns_mw": 33.925,
+        "p95_dns_mw": 255.567,
+        "mean_uvls_shed_mw": 29.164,
+        "approved_count": 33,
+        "fallback_b0_count": 7,
+        "verifier_unknown_count": 0,
+        "rejection_verdict_totals": {
+          "REJECTED_AC_VIOLATION": 30,
+          "REJECTED_FORMAL_COUNTEREXAMPLE": 10
+        },
+        "deadline_exceeded_count": 0,
+        "late_decision_executed_count": 0,
+        "verified_post_action_violations": 0,
+        "numerical_unknown_total_steps": 0,
+        "secondary_tripped_lines_total": 21,
+        "mean_pipeline_s": 2.7716,
+        "mean_controller_return_s": 2.772
+      },
+      "B3_simple_gnn": {
+        "n": 40,
+        "mean_dns_mw": 65.987,
+        "median_dns_mw": 40.122,
+        "p95_dns_mw": 194.357,
+        "mean_uvls_shed_mw": 34.32,
+        "approved_count": 1,
+        "fallback_b0_count": 39,
+        "verifier_unknown_count": 0,
+        "rejection_verdict_totals": {
+          "REJECTED_AC_VIOLATION": 4,
+          "REJECTED_FORMAL_COUNTEREXAMPLE": 155
+        },
+        "deadline_exceeded_count": 0,
+        "late_decision_executed_count": 0,
+        "verified_post_action_violations": 0,
+        "numerical_unknown_total_steps": 0,
+        "secondary_tripped_lines_total": 128,
+        "mean_pipeline_s": 0.2828,
+        "mean_controller_return_s": 0.2832
+      },
+      "M1_coupled_hgnn": {
+        "n": 40,
+        "mean_dns_mw": 36.161,
+        "median_dns_mw": 33.751,
+        "p95_dns_mw": 129.635,
+        "mean_uvls_shed_mw": 29.164,
+        "approved_count": 31,
+        "fallback_b0_count": 9,
+        "verifier_unknown_count": 0,
+        "rejection_verdict_totals": {
+          "REJECTED_AC_VIOLATION": 33,
+          "REJECTED_FORMAL_COUNTEREXAMPLE": 54
+        },
+        "deadline_exceeded_count": 0,
+        "late_decision_executed_count": 0,
+        "verified_post_action_violations": 0,
+        "numerical_unknown_total_steps": 0,
+        "secondary_tripped_lines_total": 47,
+        "mean_pipeline_s": 0.8352,
+        "mean_controller_return_s": 0.8356
+      },
+      "M1_pure_neural": {
+        "n": 40,
+        "mean_dns_mw": 62.039,
+        "median_dns_mw": 36.02,
+        "p95_dns_mw": 194.357,
+        "mean_uvls_shed_mw": 32.558,
+        "approved_count": 4,
+        "fallback_b0_count": 36,
+        "verifier_unknown_count": 0,
+        "rejection_verdict_totals": {
+          "REJECTED_FORMAL_COUNTEREXAMPLE": 216
+        },
+        "deadline_exceeded_count": 0,
+        "late_decision_executed_count": 0,
+        "verified_post_action_violations": 0,
+        "numerical_unknown_total_steps": 0,
+        "secondary_tripped_lines_total": 125,
+        "mean_pipeline_s": 0.4787,
+        "mean_controller_return_s": 0.4791
+      }
+    }
+  },
+  "summary_by_case": {
+    "case118": {
+      "0.5s": {
+        "B0_default": {
+          "n": 20,
+          "mean_dns_mw": 49.565,
+          "median_dns_mw": 35.636,
+          "p95_dns_mw": 120.571,
+          "mean_uvls_shed_mw": 20.425,
+          "approved_count": 0,
+          "fallback_b0_count": 0,
+          "verifier_unknown_count": 0,
+          "rejection_verdict_totals": {},
+          "deadline_exceeded_count": 0,
+          "late_decision_executed_count": 0,
+          "verified_post_action_violations": 0,
+          "numerical_unknown_total_steps": 0,
+          "secondary_tripped_lines_total": 111,
+          "mean_pipeline_s": 0.0,
+          "mean_controller_return_s": 0.0
+        },
+        "B1_sensitivity": {
+          "n": 20,
+          "mean_dns_mw": 58.14,
+          "median_dns_mw": 45.63,
+          "p95_dns_mw": 130.85,
+          "mean_uvls_shed_mw": 15.137,
+          "approved_count": 3,
+          "fallback_b0_count": 9,
+          "verifier_unknown_count": 0,
+          "rejection_verdict_totals": {
+            "REJECTED_AC_VIOLATION": 1,
+            "REJECTED_FORMAL_COUNTEREXAMPLE": 45
+          },
+          "deadline_exceeded_count": 8,
+          "late_decision_executed_count": 0,
+          "verified_post_action_violations": 0,
+          "numerical_unknown_total_steps": 0,
+          "secondary_tripped_lines_total": 106,
+          "mean_pipeline_s": 0.2487,
+          "mean_controller_return_s": 0.3393
+        },
+        "B2_highs_milp": {
+          "n": 20,
+          "mean_dns_mw": 25.249,
+          "median_dns_mw": 13.074,
+          "p95_dns_mw": 78.182,
+          "mean_uvls_shed_mw": 16.9,
+          "approved_count": 10,
+          "fallback_b0_count": 1,
+          "verifier_unknown_count": 0,
+          "rejection_verdict_totals": {
+            "REJECTED_AC_VIOLATION": 2
+          },
+          "deadline_exceeded_count": 9,
+          "late_decision_executed_count": 0,
+          "verified_post_action_violations": 0,
+          "numerical_unknown_total_steps": 0,
+          "secondary_tripped_lines_total": 66,
+          "mean_pipeline_s": 0.3579,
+          "mean_controller_return_s": 0.4242
+        },
+        "B3_simple_gnn": {
+          "n": 20,
+          "mean_dns_mw": 49.42,
+          "median_dns_mw": 35.636,
+          "p95_dns_mw": 120.571,
+          "mean_uvls_shed_mw": 20.425,
+          "approved_count": 1,
+          "fallback_b0_count": 18,
+          "verifier_unknown_count": 0,
+          "rejection_verdict_totals": {
+            "REJECTED_FORMAL_COUNTEREXAMPLE": 75
+          },
+          "deadline_exceeded_count": 1,
+          "late_decision_executed_count": 0,
+          "verified_post_action_violations": 0,
+          "numerical_unknown_total_steps": 0,
+          "secondary_tripped_lines_total": 103,
+          "mean_pipeline_s": 0.1828,
+          "mean_controller_return_s": 0.1994
+        },
+        "M1_coupled_hgnn": {
+          "n": 20,
+          "mean_dns_mw": 24.605,
+          "median_dns_mw": 12.481,
+          "p95_dns_mw": 78.182,
+          "mean_uvls_shed_mw": 16.9,
+          "approved_count": 11,
+          "fallback_b0_count": 5,
+          "verifier_unknown_count": 0,
+          "rejection_verdict_totals": {
+            "REJECTED_AC_VIOLATION": 3,
+            "REJECTED_FORMAL_COUNTEREXAMPLE": 25
+          },
+          "deadline_exceeded_count": 4,
+          "late_decision_executed_count": 0,
+          "verified_post_action_violations": 0,
+          "numerical_unknown_total_steps": 0,
+          "secondary_tripped_lines_total": 56,
+          "mean_pipeline_s": 0.334,
+          "mean_controller_return_s": 0.3679
+        },
+        "M1_pure_neural": {
+          "n": 20,
+          "mean_dns_mw": 49.565,
+          "median_dns_mw": 35.636,
+          "p95_dns_mw": 120.571,
+          "mean_uvls_shed_mw": 20.425,
+          "approved_count": 0,
+          "fallback_b0_count": 16,
+          "verifier_unknown_count": 0,
+          "rejection_verdict_totals": {
+            "REJECTED_FORMAL_COUNTEREXAMPLE": 94
+          },
+          "deadline_exceeded_count": 4,
+          "late_decision_executed_count": 0,
+          "verified_post_action_violations": 0,
+          "numerical_unknown_total_steps": 0,
+          "secondary_tripped_lines_total": 111,
+          "mean_pipeline_s": 0.264,
+          "mean_controller_return_s": 0.3126
+        }
+      },
+      "2.0s": {
+        "B0_default": {
+          "n": 20,
+          "mean_dns_mw": 49.565,
+          "median_dns_mw": 35.636,
+          "p95_dns_mw": 120.571,
+          "mean_uvls_shed_mw": 20.425,
+          "approved_count": 0,
+          "fallback_b0_count": 0,
+          "verifier_unknown_count": 0,
+          "rejection_verdict_totals": {},
+          "deadline_exceeded_count": 0,
+          "late_decision_executed_count": 0,
+          "verified_post_action_violations": 0,
+          "numerical_unknown_total_steps": 0,
+          "secondary_tripped_lines_total": 111,
+          "mean_pipeline_s": 0.0,
+          "mean_controller_return_s": 0.0
+        },
+        "B1_sensitivity": {
+          "n": 20,
+          "mean_dns_mw": 49.079,
+          "median_dns_mw": 24.718,
+          "p95_dns_mw": 130.85,
+          "mean_uvls_shed_mw": 9.6,
+          "approved_count": 10,
+          "fallback_b0_count": 10,
+          "verifier_unknown_count": 0,
+          "rejection_verdict_totals": {
+            "REJECTED_AC_VIOLATION": 8,
+            "REJECTED_FORMAL_COUNTEREXAMPLE": 49
+          },
+          "deadline_exceeded_count": 0,
+          "late_decision_executed_count": 0,
+          "verified_post_action_violations": 0,
+          "numerical_unknown_total_steps": 0,
+          "secondary_tripped_lines_total": 62,
+          "mean_pipeline_s": 0.5626,
+          "mean_controller_return_s": 0.563
+        },
+        "B2_highs_milp": {
+          "n": 20,
+          "mean_dns_mw": 51.934,
+          "median_dns_mw": 1.75,
+          "p95_dns_mw": 258.871,
+          "mean_uvls_shed_mw": 13.375,
+          "approved_count": 16,
+          "fallback_b0_count": 2,
+          "verifier_unknown_count": 0,
+          "rejection_verdict_totals": {
+            "REJECTED_AC_VIOLATION": 12
+          },
+          "deadline_exceeded_count": 2,
+          "late_decision_executed_count": 0,
+          "verified_post_action_violations": 0,
+          "numerical_unknown_total_steps": 0,
+          "secondary_tripped_lines_total": 18,
+          "mean_pipeline_s": 0.957,
+          "mean_controller_return_s": 1.0619
+        },
+        "B3_simple_gnn": {
+          "n": 20,
+          "mean_dns_mw": 49.42,
+          "median_dns_mw": 35.636,
+          "p95_dns_mw": 120.571,
+          "mean_uvls_shed_mw": 20.425,
+          "approved_count": 1,
+          "fallback_b0_count": 19,
+          "verifier_unknown_count": 0,
+          "rejection_verdict_totals": {
+            "REJECTED_AC_VIOLATION": 4,
+            "REJECTED_FORMAL_COUNTEREXAMPLE": 75
+          },
+          "deadline_exceeded_count": 0,
+          "late_decision_executed_count": 0,
+          "verified_post_action_violations": 0,
+          "numerical_unknown_total_steps": 0,
+          "secondary_tripped_lines_total": 103,
+          "mean_pipeline_s": 0.2271,
+          "mean_controller_return_s": 0.2275
+        },
+        "M1_coupled_hgnn": {
+          "n": 20,
+          "mean_dns_mw": 24.806,
+          "median_dns_mw": 0.0,
+          "p95_dns_mw": 129.635,
+          "mean_uvls_shed_mw": 10.812,
+          "approved_count": 15,
+          "fallback_b0_count": 5,
+          "verifier_unknown_count": 0,
+          "rejection_verdict_totals": {
+            "REJECTED_AC_VIOLATION": 17,
+            "REJECTED_FORMAL_COUNTEREXAMPLE": 29
+          },
+          "deadline_exceeded_count": 0,
+          "late_decision_executed_count": 0,
+          "verified_post_action_violations": 0,
+          "numerical_unknown_total_steps": 0,
+          "secondary_tripped_lines_total": 40,
+          "mean_pipeline_s": 0.591,
+          "mean_controller_return_s": 0.5914
+        },
+        "M1_pure_neural": {
+          "n": 20,
+          "mean_dns_mw": 41.524,
+          "median_dns_mw": 30.25,
+          "p95_dns_mw": 120.571,
+          "mean_uvls_shed_mw": 16.9,
+          "approved_count": 4,
+          "fallback_b0_count": 16,
+          "verifier_unknown_count": 0,
+          "rejection_verdict_totals": {
+            "REJECTED_FORMAL_COUNTEREXAMPLE": 96
+          },
+          "deadline_exceeded_count": 0,
+          "late_decision_executed_count": 0,
+          "verified_post_action_violations": 0,
+          "numerical_unknown_total_steps": 0,
+          "secondary_tripped_lines_total": 100,
+          "mean_pipeline_s": 0.5199,
+          "mean_controller_return_s": 0.5202
+        }
+      },
+      "10.0s": {
+        "B0_default": {
+          "n": 20,
+          "mean_dns_mw": 49.565,
+          "median_dns_mw": 35.636,
+          "p95_dns_mw": 120.571,
+          "mean_uvls_shed_mw": 20.425,
+          "approved_count": 0,
+          "fallback_b0_count": 0,
+          "verifier_unknown_count": 0,
+          "rejection_verdict_totals": {},
+          "deadline_exceeded_count": 0,
+          "late_decision_executed_count": 0,
+          "verified_post_action_violations": 0,
+          "numerical_unknown_total_steps": 0,
+          "secondary_tripped_lines_total": 111,
+          "mean_pipeline_s": 0.0,
+          "mean_controller_return_s": 0.0
+        },
+        "B1_sensitivity": {
+          "n": 20,
+          "mean_dns_mw": 49.079,
+          "median_dns_mw": 24.718,
+          "p95_dns_mw": 130.85,
+          "mean_uvls_shed_mw": 9.6,
+          "approved_count": 10,
+          "fallback_b0_count": 10,
+          "verifier_unknown_count": 0,
+          "rejection_verdict_totals": {
+            "REJECTED_AC_VIOLATION": 8,
+            "REJECTED_FORMAL_COUNTEREXAMPLE": 49
+          },
+          "deadline_exceeded_count": 0,
+          "late_decision_executed_count": 0,
+          "verified_post_action_violations": 0,
+          "numerical_unknown_total_steps": 0,
+          "secondary_tripped_lines_total": 62,
+          "mean_pipeline_s": 0.5295,
+          "mean_controller_return_s": 0.5299
+        },
+        "B2_highs_milp": {
+          "n": 20,
+          "mean_dns_mw": 67.865,
+          "median_dns_mw": 1.75,
+          "p95_dns_mw": 258.871,
+          "mean_uvls_shed_mw": 10.812,
+          "approved_count": 17,
+          "fallback_b0_count": 3,
+          "verifier_unknown_count": 0,
+          "rejection_verdict_totals": {
+            "REJECTED_AC_VIOLATION": 15,
+            "REJECTED_FORMAL_COUNTEREXAMPLE": 4
+          },
+          "deadline_exceeded_count": 0,
+          "late_decision_executed_count": 0,
+          "verified_post_action_violations": 0,
+          "numerical_unknown_total_steps": 0,
+          "secondary_tripped_lines_total": 16,
+          "mean_pipeline_s": 1.896,
+          "mean_controller_return_s": 1.8964
+        },
+        "B3_simple_gnn": {
+          "n": 20,
+          "mean_dns_mw": 49.42,
+          "median_dns_mw": 35.636,
+          "p95_dns_mw": 120.571,
+          "mean_uvls_shed_mw": 20.425,
+          "approved_count": 1,
+          "fallback_b0_count": 19,
+          "verifier_unknown_count": 0,
+          "rejection_verdict_totals": {
+            "REJECTED_AC_VIOLATION": 4,
+            "REJECTED_FORMAL_COUNTEREXAMPLE": 75
+          },
+          "deadline_exceeded_count": 0,
+          "late_decision_executed_count": 0,
+          "verified_post_action_violations": 0,
+          "numerical_unknown_total_steps": 0,
+          "secondary_tripped_lines_total": 103,
+          "mean_pipeline_s": 0.2277,
+          "mean_controller_return_s": 0.2281
+        },
+        "M1_coupled_hgnn": {
+          "n": 20,
+          "mean_dns_mw": 24.806,
+          "median_dns_mw": 0.0,
+          "p95_dns_mw": 129.635,
+          "mean_uvls_shed_mw": 10.812,
+          "approved_count": 15,
+          "fallback_b0_count": 5,
+          "verifier_unknown_count": 0,
+          "rejection_verdict_totals": {
+            "REJECTED_AC_VIOLATION": 17,
+            "REJECTED_FORMAL_COUNTEREXAMPLE": 29
+          },
+          "deadline_exceeded_count": 0,
+          "late_decision_executed_count": 0,
+          "verified_post_action_violations": 0,
+          "numerical_unknown_total_steps": 0,
+          "secondary_tripped_lines_total": 40,
+          "mean_pipeline_s": 0.574,
+          "mean_controller_return_s": 0.5743
+        },
+        "M1_pure_neural": {
+          "n": 20,
+          "mean_dns_mw": 41.524,
+          "median_dns_mw": 30.25,
+          "p95_dns_mw": 120.571,
+          "mean_uvls_shed_mw": 16.9,
+          "approved_count": 4,
+          "fallback_b0_count": 16,
+          "verifier_unknown_count": 0,
+          "rejection_verdict_totals": {
+            "REJECTED_FORMAL_COUNTEREXAMPLE": 96
+          },
+          "deadline_exceeded_count": 0,
+          "late_decision_executed_count": 0,
+          "verified_post_action_violations": 0,
+          "numerical_unknown_total_steps": 0,
+          "secondary_tripped_lines_total": 100,
+          "mean_pipeline_s": 0.5348,
+          "mean_controller_return_s": 0.5352
+        }
+      }
+    },
+    "case300": {
+      "0.5s": {
+        "B0_default": {
+          "n": 20,
+          "mean_dns_mw": 82.554,
+          "median_dns_mw": 44.543,
+          "p95_dns_mw": 308.729,
+          "mean_uvls_shed_mw": 48.216,
+          "approved_count": 0,
+          "fallback_b0_count": 0,
+          "verifier_unknown_count": 0,
+          "rejection_verdict_totals": {},
+          "deadline_exceeded_count": 0,
+          "late_decision_executed_count": 0,
+          "verified_post_action_violations": 0,
+          "numerical_unknown_total_steps": 0,
+          "secondary_tripped_lines_total": 25,
+          "mean_pipeline_s": 0.0,
+          "mean_controller_return_s": 0.0
+        },
+        "B1_sensitivity": {
+          "n": 20,
+          "mean_dns_mw": 76.987,
+          "median_dns_mw": 40.122,
+          "p95_dns_mw": 308.729,
+          "mean_uvls_shed_mw": 47.516,
+          "approved_count": 6,
+          "fallback_b0_count": 12,
+          "verifier_unknown_count": 0,
+          "rejection_verdict_totals": {
+            "REJECTED_FORMAL_COUNTEREXAMPLE": 50
+          },
+          "deadline_exceeded_count": 2,
+          "late_decision_executed_count": 0,
+          "verified_post_action_violations": 0,
+          "numerical_unknown_total_steps": 0,
+          "secondary_tripped_lines_total": 21,
+          "mean_pipeline_s": 0.3106,
+          "mean_controller_return_s": 0.3299
+        },
+        "B2_highs_milp": {
+          "n": 20,
+          "mean_dns_mw": 47.516,
+          "median_dns_mw": 34.233,
+          "p95_dns_mw": 98.63,
+          "mean_uvls_shed_mw": 47.516,
+          "approved_count": 8,
+          "fallback_b0_count": 3,
+          "verifier_unknown_count": 0,
+          "rejection_verdict_totals": {
+            "REJECTED_AC_VIOLATION": 3,
+            "REJECTED_FORMAL_COUNTEREXAMPLE": 2
+          },
+          "deadline_exceeded_count": 9,
+          "late_decision_executed_count": 0,
+          "verified_post_action_violations": 0,
+          "numerical_unknown_total_steps": 0,
+          "secondary_tripped_lines_total": 9,
+          "mean_pipeline_s": 0.4456,
+          "mean_controller_return_s": 0.47
+        },
+        "B3_simple_gnn": {
+          "n": 20,
+          "mean_dns_mw": 82.554,
+          "median_dns_mw": 44.543,
+          "p95_dns_mw": 308.729,
+          "mean_uvls_shed_mw": 48.216,
+          "approved_count": 0,
+          "fallback_b0_count": 18,
+          "verifier_unknown_count": 0,
+          "rejection_verdict_totals": {
+            "REJECTED_FORMAL_COUNTEREXAMPLE": 71
+          },
+          "deadline_exceeded_count": 2,
+          "late_decision_executed_count": 0,
+          "verified_post_action_violations": 0,
+          "numerical_unknown_total_steps": 0,
+          "secondary_tripped_lines_total": 25,
+          "mean_pipeline_s": 0.3074,
+          "mean_controller_return_s": 0.3271
+        },
+        "M1_coupled_hgnn": {
+          "n": 20,
+          "mean_dns_mw": 47.516,
+          "median_dns_mw": 34.233,
+          "p95_dns_mw": 98.63,
+          "mean_uvls_shed_mw": 47.516,
+          "approved_count": 12,
+          "fallback_b0_count": 1,
+          "verifier_unknown_count": 0,
+          "rejection_verdict_totals": {
+            "REJECTED_AC_VIOLATION": 2,
+            "REJECTED_FORMAL_COUNTEREXAMPLE": 1
+          },
+          "deadline_exceeded_count": 7,
+          "late_decision_executed_count": 0,
+          "verified_post_action_violations": 0,
+          "numerical_unknown_total_steps": 0,
+          "secondary_tripped_lines_total": 9,
+          "mean_pipeline_s": 0.4025,
+          "mean_controller_return_s": 0.4373
+        },
+        "M1_pure_neural": {
+          "n": 20,
+          "mean_dns_mw": 82.554,
+          "median_dns_mw": 44.543,
+          "p95_dns_mw": 308.729,
+          "mean_uvls_shed_mw": 48.216,
+          "approved_count": 0,
+          "fallback_b0_count": 19,
+          "verifier_unknown_count": 0,
+          "rejection_verdict_totals": {
+            "REJECTED_FORMAL_COUNTEREXAMPLE": 111
+          },
+          "deadline_exceeded_count": 1,
+          "late_decision_executed_count": 0,
+          "verified_post_action_violations": 0,
+          "numerical_unknown_total_steps": 0,
+          "secondary_tripped_lines_total": 25,
+          "mean_pipeline_s": 0.4266,
+          "mean_controller_return_s": 0.4345
+        }
+      },
+      "2.0s": {
+        "B0_default": {
+          "n": 20,
+          "mean_dns_mw": 82.554,
+          "median_dns_mw": 44.543,
+          "p95_dns_mw": 308.729,
+          "mean_uvls_shed_mw": 48.216,
+          "approved_count": 0,
+          "fallback_b0_count": 0,
+          "verifier_unknown_count": 0,
+          "rejection_verdict_totals": {},
+          "deadline_exceeded_count": 0,
+          "late_decision_executed_count": 0,
+          "verified_post_action_violations": 0,
+          "numerical_unknown_total_steps": 0,
+          "secondary_tripped_lines_total": 25,
+          "mean_pipeline_s": 0.0,
+          "mean_controller_return_s": 0.0
+        },
+        "B1_sensitivity": {
+          "n": 20,
+          "mean_dns_mw": 77.352,
+          "median_dns_mw": 40.122,
+          "p95_dns_mw": 308.729,
+          "mean_uvls_shed_mw": 47.516,
+          "approved_count": 7,
+          "fallback_b0_count": 13,
+          "verifier_unknown_count": 0,
+          "rejection_verdict_totals": {
+            "REJECTED_AC_VIOLATION": 1,
+            "REJECTED_FORMAL_COUNTEREXAMPLE": 56
+          },
+          "deadline_exceeded_count": 0,
+          "late_decision_executed_count": 0,
+          "verified_post_action_violations": 0,
+          "numerical_unknown_total_steps": 0,
+          "secondary_tripped_lines_total": 21,
+          "mean_pipeline_s": 0.3784,
+          "mean_controller_return_s": 0.3788
+        },
+        "B2_highs_milp": {
+          "n": 20,
+          "mean_dns_mw": 57.156,
+          "median_dns_mw": 34.233,
+          "p95_dns_mw": 193.268,
+          "mean_uvls_shed_mw": 47.516,
+          "approved_count": 14,
+          "fallback_b0_count": 2,
+          "verifier_unknown_count": 0,
+          "rejection_verdict_totals": {
+            "REJECTED_AC_VIOLATION": 6,
+            "REJECTED_FORMAL_COUNTEREXAMPLE": 7
+          },
+          "deadline_exceeded_count": 4,
+          "late_decision_executed_count": 0,
+          "verified_post_action_violations": 0,
+          "numerical_unknown_total_steps": 0,
+          "secondary_tripped_lines_total": 9,
+          "mean_pipeline_s": 1.1796,
+          "mean_controller_return_s": 1.3032
+        },
+        "B3_simple_gnn": {
+          "n": 20,
+          "mean_dns_mw": 82.554,
+          "median_dns_mw": 44.543,
+          "p95_dns_mw": 308.729,
+          "mean_uvls_shed_mw": 48.216,
+          "approved_count": 0,
+          "fallback_b0_count": 20,
+          "verifier_unknown_count": 0,
+          "rejection_verdict_totals": {
+            "REJECTED_FORMAL_COUNTEREXAMPLE": 80
+          },
+          "deadline_exceeded_count": 0,
+          "late_decision_executed_count": 0,
+          "verified_post_action_violations": 0,
+          "numerical_unknown_total_steps": 0,
+          "secondary_tripped_lines_total": 25,
+          "mean_pipeline_s": 0.3256,
+          "mean_controller_return_s": 0.326
+        },
+        "M1_coupled_hgnn": {
+          "n": 20,
+          "mean_dns_mw": 47.516,
+          "median_dns_mw": 34.233,
+          "p95_dns_mw": 98.63,
+          "mean_uvls_shed_mw": 47.516,
+          "approved_count": 16,
+          "fallback_b0_count": 2,
+          "verifier_unknown_count": 0,
+          "rejection_verdict_totals": {
+            "REJECTED_AC_VIOLATION": 9,
+            "REJECTED_FORMAL_COUNTEREXAMPLE": 16
+          },
+          "deadline_exceeded_count": 2,
+          "late_decision_executed_count": 0,
+          "verified_post_action_violations": 0,
+          "numerical_unknown_total_steps": 0,
+          "secondary_tripped_lines_total": 7,
+          "mean_pipeline_s": 0.7451,
+          "mean_controller_return_s": 0.871
+        },
+        "M1_pure_neural": {
+          "n": 20,
+          "mean_dns_mw": 82.554,
+          "median_dns_mw": 44.543,
+          "p95_dns_mw": 308.729,
+          "mean_uvls_shed_mw": 48.216,
+          "approved_count": 0,
+          "fallback_b0_count": 20,
+          "verifier_unknown_count": 0,
+          "rejection_verdict_totals": {
+            "REJECTED_FORMAL_COUNTEREXAMPLE": 120
+          },
+          "deadline_exceeded_count": 0,
+          "late_decision_executed_count": 0,
+          "verified_post_action_violations": 0,
+          "numerical_unknown_total_steps": 0,
+          "secondary_tripped_lines_total": 25,
+          "mean_pipeline_s": 0.4219,
+          "mean_controller_return_s": 0.4223
+        }
+      },
+      "10.0s": {
+        "B0_default": {
+          "n": 20,
+          "mean_dns_mw": 82.554,
+          "median_dns_mw": 44.543,
+          "p95_dns_mw": 308.729,
+          "mean_uvls_shed_mw": 48.216,
+          "approved_count": 0,
+          "fallback_b0_count": 0,
+          "verifier_unknown_count": 0,
+          "rejection_verdict_totals": {},
+          "deadline_exceeded_count": 0,
+          "late_decision_executed_count": 0,
+          "verified_post_action_violations": 0,
+          "numerical_unknown_total_steps": 0,
+          "secondary_tripped_lines_total": 25,
+          "mean_pipeline_s": 0.0,
+          "mean_controller_return_s": 0.0
+        },
+        "B1_sensitivity": {
+          "n": 20,
+          "mean_dns_mw": 77.352,
+          "median_dns_mw": 40.122,
+          "p95_dns_mw": 308.729,
+          "mean_uvls_shed_mw": 47.516,
+          "approved_count": 7,
+          "fallback_b0_count": 13,
+          "verifier_unknown_count": 0,
+          "rejection_verdict_totals": {
+            "REJECTED_AC_VIOLATION": 1,
+            "REJECTED_FORMAL_COUNTEREXAMPLE": 56
+          },
+          "deadline_exceeded_count": 0,
+          "late_decision_executed_count": 0,
+          "verified_post_action_violations": 0,
+          "numerical_unknown_total_steps": 0,
+          "secondary_tripped_lines_total": 21,
+          "mean_pipeline_s": 0.3743,
+          "mean_controller_return_s": 0.3747
+        },
+        "B2_highs_milp": {
+          "n": 20,
+          "mean_dns_mw": 65.638,
+          "median_dns_mw": 34.233,
+          "p95_dns_mw": 201.75,
+          "mean_uvls_shed_mw": 47.516,
+          "approved_count": 16,
+          "fallback_b0_count": 4,
+          "verifier_unknown_count": 0,
+          "rejection_verdict_totals": {
+            "REJECTED_AC_VIOLATION": 15,
+            "REJECTED_FORMAL_COUNTEREXAMPLE": 6
+          },
+          "deadline_exceeded_count": 0,
+          "late_decision_executed_count": 0,
+          "verified_post_action_violations": 0,
+          "numerical_unknown_total_steps": 0,
+          "secondary_tripped_lines_total": 5,
+          "mean_pipeline_s": 3.6472,
+          "mean_controller_return_s": 3.6476
+        },
+        "B3_simple_gnn": {
+          "n": 20,
+          "mean_dns_mw": 82.554,
+          "median_dns_mw": 44.543,
+          "p95_dns_mw": 308.729,
+          "mean_uvls_shed_mw": 48.216,
+          "approved_count": 0,
+          "fallback_b0_count": 20,
+          "verifier_unknown_count": 0,
+          "rejection_verdict_totals": {
+            "REJECTED_FORMAL_COUNTEREXAMPLE": 80
+          },
+          "deadline_exceeded_count": 0,
+          "late_decision_executed_count": 0,
+          "verified_post_action_violations": 0,
+          "numerical_unknown_total_steps": 0,
+          "secondary_tripped_lines_total": 25,
+          "mean_pipeline_s": 0.338,
+          "mean_controller_return_s": 0.3384
+        },
+        "M1_coupled_hgnn": {
+          "n": 20,
+          "mean_dns_mw": 47.516,
+          "median_dns_mw": 34.233,
+          "p95_dns_mw": 98.63,
+          "mean_uvls_shed_mw": 47.516,
+          "approved_count": 16,
+          "fallback_b0_count": 4,
+          "verifier_unknown_count": 0,
+          "rejection_verdict_totals": {
+            "REJECTED_AC_VIOLATION": 16,
+            "REJECTED_FORMAL_COUNTEREXAMPLE": 25
+          },
+          "deadline_exceeded_count": 0,
+          "late_decision_executed_count": 0,
+          "verified_post_action_violations": 0,
+          "numerical_unknown_total_steps": 0,
+          "secondary_tripped_lines_total": 7,
+          "mean_pipeline_s": 1.0964,
+          "mean_controller_return_s": 1.0968
+        },
+        "M1_pure_neural": {
+          "n": 20,
+          "mean_dns_mw": 82.554,
+          "median_dns_mw": 44.543,
+          "p95_dns_mw": 308.729,
+          "mean_uvls_shed_mw": 48.216,
+          "approved_count": 0,
+          "fallback_b0_count": 20,
+          "verifier_unknown_count": 0,
+          "rejection_verdict_totals": {
+            "REJECTED_FORMAL_COUNTEREXAMPLE": 120
+          },
+          "deadline_exceeded_count": 0,
+          "late_decision_executed_count": 0,
+          "verified_post_action_violations": 0,
+          "numerical_unknown_total_steps": 0,
+          "secondary_tripped_lines_total": 25,
+          "mean_pipeline_s": 0.4225,
+          "mean_controller_return_s": 0.423
+        }
+      }
+    }
+  },
+  "paired_bootstrap_by_budget": {
+    "0.5s": {
+      "M1_coupled_hgnn": {
+        "candidate_policy": "M1_coupled_hgnn",
+        "compute_budget_s": 0.5,
+        "decision": "NO_GO_HOLD_GATE2",
+        "paired_scenarios_n": 40,
+        "best_baseline_at_budget": "B2_highs_milp",
+        "best_baseline_mean_dns_mw": 36.382,
+        "candidate_mean_dns_mw": 36.06,
+        "relative_dns_reduction_vs_best_baseline_pct": 0.885,
+        "best_baseline_min_p95_dns_mw": 95.67,
+        "candidate_p95_dns_mw": 95.67,
+        "paired_bootstrap_vs_best_baseline": {
+          "mean_reduction_mw": 0.3219,
+          "ci95_low_mw": 0.0,
+          "ci95_high_mw": 0.9657
+        },
+        "ci95_low_positive": false,
+        "late_decisions": 0,
+        "verified_violations": 0
+      },
+      "M1_pure_neural": {
+        "candidate_policy": "M1_pure_neural",
+        "compute_budget_s": 0.5,
+        "decision": "NO_GO_HOLD_GATE2",
+        "paired_scenarios_n": 40,
+        "best_baseline_at_budget": "B2_highs_milp",
+        "best_baseline_mean_dns_mw": 36.382,
+        "candidate_mean_dns_mw": 66.06,
+        "relative_dns_reduction_vs_best_baseline_pct": -81.573,
+        "best_baseline_min_p95_dns_mw": 95.67,
+        "candidate_p95_dns_mw": 194.357,
+        "paired_bootstrap_vs_best_baseline": {
+          "mean_reduction_mw": -29.6775,
+          "ci95_low_mw": -52.3927,
+          "ci95_high_mw": -11.6949
+        },
+        "ci95_low_positive": false,
+        "late_decisions": 0,
+        "verified_violations": 0
+      }
+    },
+    "2.0s": {
+      "M1_coupled_hgnn": {
+        "candidate_policy": "M1_coupled_hgnn",
+        "compute_budget_s": 2.0,
+        "decision": "NO_GO_HOLD_GATE2",
+        "paired_scenarios_n": 40,
+        "best_baseline_at_budget": "B2_highs_milp",
+        "best_baseline_mean_dns_mw": 54.545,
+        "candidate_mean_dns_mw": 36.161,
+        "relative_dns_reduction_vs_best_baseline_pct": 33.704,
+        "best_baseline_min_p95_dns_mw": 194.357,
+        "candidate_p95_dns_mw": 129.635,
+        "paired_bootstrap_vs_best_baseline": {
+          "mean_reduction_mw": 18.3843,
+          "ci95_low_mw": -2.1009,
+          "ci95_high_mw": 45.0636
+        },
+        "ci95_low_positive": false,
+        "late_decisions": 0,
+        "verified_violations": 0
+      },
+      "M1_pure_neural": {
+        "candidate_policy": "M1_pure_neural",
+        "compute_budget_s": 2.0,
+        "decision": "NO_GO_HOLD_GATE2",
+        "paired_scenarios_n": 40,
+        "best_baseline_at_budget": "B2_highs_milp",
+        "best_baseline_mean_dns_mw": 54.545,
+        "candidate_mean_dns_mw": 62.039,
+        "relative_dns_reduction_vs_best_baseline_pct": -13.739,
+        "best_baseline_min_p95_dns_mw": 194.357,
+        "candidate_p95_dns_mw": 194.357,
+        "paired_bootstrap_vs_best_baseline": {
+          "mean_reduction_mw": -7.494,
+          "ci95_low_mw": -39.1251,
+          "ci95_high_mw": 25.9465
+        },
+        "ci95_low_positive": false,
+        "late_decisions": 0,
+        "verified_violations": 0
+      }
+    },
+    "10.0s": {
+      "M1_coupled_hgnn": {
+        "candidate_policy": "M1_coupled_hgnn",
+        "compute_budget_s": 10.0,
+        "decision": "GO_UNLOCK_GATE2",
+        "paired_scenarios_n": 40,
+        "best_baseline_at_budget": "B1_sensitivity",
+        "best_baseline_mean_dns_mw": 63.215,
+        "candidate_mean_dns_mw": 36.161,
+        "relative_dns_reduction_vs_best_baseline_pct": 42.797,
+        "best_baseline_min_p95_dns_mw": 194.357,
+        "candidate_p95_dns_mw": 129.635,
+        "paired_bootstrap_vs_best_baseline": {
+          "mean_reduction_mw": 27.0546,
+          "ci95_low_mw": 6.1845,
+          "ci95_high_mw": 51.4359
+        },
+        "ci95_low_positive": true,
+        "late_decisions": 0,
+        "verified_violations": 0
+      },
+      "M1_pure_neural": {
+        "candidate_policy": "M1_pure_neural",
+        "compute_budget_s": 10.0,
+        "decision": "NO_GO_HOLD_GATE2",
+        "paired_scenarios_n": 40,
+        "best_baseline_at_budget": "B1_sensitivity",
+        "best_baseline_mean_dns_mw": 63.215,
+        "candidate_mean_dns_mw": 62.039,
+        "relative_dns_reduction_vs_best_baseline_pct": 1.86,
+        "best_baseline_min_p95_dns_mw": 194.357,
+        "candidate_p95_dns_mw": 194.357,
+        "paired_bootstrap_vs_best_baseline": {
+          "mean_reduction_mw": 1.1764,
+          "ci95_low_mw": -9.1411,
+          "ci95_high_mw": 11.886
+        },
+        "ci95_low_positive": false,
+        "late_decisions": 0,
+        "verified_violations": 0
+      }
+    }
+  },
+  "gate2_unlock_checks_at_2s": {
+    "M1_coupled_hgnn": {
+      "candidate_policy": "M1_coupled_hgnn",
+      "compute_budget_s": 2.0,
+      "decision": "NO_GO_HOLD_GATE2",
+      "paired_scenarios_n": 40,
+      "best_baseline_at_budget": "B2_highs_milp",
+      "best_baseline_mean_dns_mw": 54.545,
+      "candidate_mean_dns_mw": 36.161,
+      "relative_dns_reduction_vs_best_baseline_pct": 33.704,
+      "best_baseline_min_p95_dns_mw": 194.357,
+      "candidate_p95_dns_mw": 129.635,
+      "paired_bootstrap_vs_best_baseline": {
+        "mean_reduction_mw": 18.3843,
+        "ci95_low_mw": -2.1009,
+        "ci95_high_mw": 45.0636
+      },
+      "ci95_low_positive": false,
+      "late_decisions": 0,
+      "verified_violations": 0
+    },
+    "M1_pure_neural": {
+      "candidate_policy": "M1_pure_neural",
+      "compute_budget_s": 2.0,
+      "decision": "NO_GO_HOLD_GATE2",
+      "paired_scenarios_n": 40,
+      "best_baseline_at_budget": "B2_highs_milp",
+      "best_baseline_mean_dns_mw": 54.545,
+      "candidate_mean_dns_mw": 62.039,
+      "relative_dns_reduction_vs_best_baseline_pct": -13.739,
+      "best_baseline_min_p95_dns_mw": 194.357,
+      "candidate_p95_dns_mw": 194.357,
+      "paired_bootstrap_vs_best_baseline": {
+        "mean_reduction_mw": -7.494,
+        "ci95_low_mw": -39.1251,
+        "ci95_high_mw": 25.9465
+      },
+      "ci95_low_positive": false,
+      "late_decisions": 0,
+      "verified_violations": 0
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "version": "gate0-v1",
+  "splits": {
+    "train": [
+      {
+        "case_name": "case30",
+        "loader": "case30",
+        "license": "BSD-3-Clause (pandapower/IEEE)",
+        "notes": "Training topology",
+        "sha256": "b7433cc93a2d853295cad79f5072272645d09645af082329adda044cd6768992",
+        "buses": 30,
+        "lines": 41,
+        "trafos": 0,
+        "gens": 5,
+        "loads": 20
+      },
+      {
+        "case_name": "case39",
+        "loader": "case39",
+        "license": "BSD-3-Clause (pandapower/IEEE)",
+        "notes": "Training topology",
+        "sha256": "b4e0173a89895f4f5637f8d1158bb8216ae8471e4e4ba79d366f325c8f2d38db",
+        "buses": 39,
+        "lines": 35,
+        "trafos": 11,
+        "gens": 9,
+        "loads": 21
+      },
+      {
+        "case_name": "case57",
+        "loader": "case57",
+        "license": "BSD-3-Clause (pandapower/IEEE)",
+        "notes": "Training topology",
+        "sha256": "89078826849db505707dd59efc45ec5dec5150d368eb77d75c8c4c561ffff040",
+        "buses": 57,
+        "lines": 63,
+        "trafos": 17,
+        "gens": 6,
+        "loads": 42
+      }
+    ],
+    "val": [
+      {
+        "case_name": "case118",
+        "loader": "case118",
+        "license": "BSD-3-Clause (pandapower/IEEE)",
+        "notes": "Validation & Gate 0 coupled scenario topology",
+        "sha256": "54c57a7810863648fb97505902ddc5ddd909675cfa2860f589fae542acb50d19",
+        "buses": 118,
+        "lines": 173,
+        "trafos": 13,
+        "gens": 53,
+        "loads": 99
+      },
+      {
+        "case_name": "case300",
+        "loader": "case300",
+        "license": "BSD-3-Clause (pandapower/IEEE)",
+        "notes": "Ill-conditioned validation stress topology (fails base enforce_q_lims=True NR)",
+        "sha256": "2f1c81cfd7784fd6bde5c6842583af777a5b3e70e8b757d6d71614fc5c2e6193",
+        "buses": 300,
+        "lines": 283,
+        "trafos": 128,
+        "gens": 68,
+        "loads": 193
+      }
+    ],
+    "frozen_test": [
+      {
+        "case_name": "case1354pegase",
+        "loader": "case1354pegase",
+        "license": "CC BY 4.0 (EU FP7 PEGASE / MATPOWER; Josz, Fliscounakis, Maeght, Panciatici)",
+        "attribution_url": "https://creativecommons.org/licenses/by/4.0/",
+        "notes": "FROZEN TEST ONLY \u2014 synthetic 380/220 kV European transmission benchmark; NEVER used for tuning.",
+        "sha256": "0aa8a11cea1e0ad385a57afcfebe6c3ac7222fdf219dfbfd2aa0b4bc9290fbc7",
+        "buses": 1354,
+        "lines": 1751,
+        "trafos": 240,
+        "gens": 259,
+        "loads": 621
+      }
+    ]
+  },
+  "all_sha256": [
+    "b7433cc93a2d853295cad79f5072272645d09645af082329adda044cd6768992",
+    "b4e0173a89895f4f5637f8d1158bb8216ae8471e4e4ba79d366f325c8f2d38db",
+    "89078826849db505707dd59efc45ec5dec5150d368eb77d75c8c4c561ffff040",
+    "54c57a7810863648fb97505902ddc5ddd909675cfa2860f589fae542acb50d19",
+    "2f1c81cfd7784fd6bde5c6842583af777a5b3e70e8b757d6d71614fc5c2e6193",
+    "0aa8a11cea1e0ad385a57afcfebe6c3ac7222fdf219dfbfd2aa0b4bc9290fbc7"
+  ]
+}
